@@ -39,7 +39,7 @@ kubectl --namespace valheim get service valheim-valheim-arm64
 
 | Value | Default | Description |
 | --- | --- | --- |
-| `image.repository` | `ghcr.io/zhmarvi/valheim-arm64` | Container image repository |
+| `image.repository` | `ghcr.io/kernelpanic53/valheim-arm64` | Container image repository |
 | `image.tag` | `latest` | Moving default-branch alias; use a `build-YYYYMMDD-HHmmss` tag for repeatable deployments |
 | `server.name` | `Valheim ARM64` | Public server name |
 | `server.worldName` | `Dedicated` | World save name |

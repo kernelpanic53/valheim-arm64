@@ -8,5 +8,5 @@ resources:
   - statefulset.yaml
 images:
   - name: valheim-arm64
-    newName: ghcr.io/replace-me/valheim-arm64
+    newName: ghcr.io/kernelpanic53/valheim-arm64
     newTag: latest

@@ -57,7 +57,7 @@ kubectl --namespace valheim logs --follow \
   statefulset/valheim-valheim-arm64
 ```
 
-The chart defaults to `ghcr.io/zhmarvi/valheim-arm64:latest`. Set `image.repository` if you publish the image from a fork. It derives all three UDP ports from `server.port`, supports LoadBalancer/NodePort/ClusterIP Services, and allows storage classes or existing claims to be configured. See the [chart README](charts/valheim-arm64/README.md) and [`values.yaml`](charts/valheim-arm64/values.yaml) for all options.
+The chart defaults to `ghcr.io/kernelpanic53/valheim-arm64:latest`. Set `image.repository` if you publish the image from a fork. It derives all three UDP ports from `server.port`, supports LoadBalancer/NodePort/ClusterIP Services, and allows storage classes or existing claims to be configured. See the [chart README](charts/valheim-arm64/README.md) and [`values.yaml`](charts/valheim-arm64/values.yaml) for all options.
 
 Inspect the external address with:
 
@@ -74,7 +74,7 @@ The default Helm release creates:
 
 ### Kustomize alternative
 
-The static manifests remain available for installations that do not use Helm. Edit `k8s/base/kustomization.yaml` and replace `ghcr.io/replace-me/valheim-arm64` with the image published by your repository, then run:
+The static manifests remain available for installations that do not use Helm. The Kustomize manifests use `ghcr.io/kernelpanic53/valheim-arm64` by default. Set `images[0].newName` in `k8s/base/kustomization.yaml` if you publish from a fork, then run:
 
 ```bash
 kubectl apply -f k8s/base/namespace.yaml
@@ -138,7 +138,7 @@ Use `latest` to follow new default-branch builds automatically, or pin a timesta
 
 ```yaml
 image:
-  repository: ghcr.io/zhmarvi/valheim-arm64
+  repository: ghcr.io/kernelpanic53/valheim-arm64
   tag: build-20260926-174532
   digest: ""
   pullPolicy: IfNotPresent

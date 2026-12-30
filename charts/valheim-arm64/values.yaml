@@ -3,7 +3,7 @@ fullnameOverride: ""
 commonLabels: {}
 
 image:
-  repository: ghcr.io/zhmarvi/valheim-arm64
+  repository: ghcr.io/kernelpanic53/valheim-arm64
   tag: latest
   digest: ""
   pullPolicy: Always
